@@ -1,0 +1,18 @@
+# Unreal rebuilds these automatically
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# Fab pack demo maps (not used by Eldoria levels, saves LFS storage)
+Content/MWLandscapeAutoMaterial/Maps/LandscapeAutoMaterial_*_Example.umap
